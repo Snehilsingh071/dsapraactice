@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Snehilsingh071/dsapraactice/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Snehilsingh071/dsapraactice/tree/master/0347-top-k-frequent-elements) |
+| [0414-third-maximum-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Snehilsingh071/dsapraactice/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Snehilsingh071/dsapraactice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0611-valid-triangle-number) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/Snehilsingh071/dsapraactice/tree/master/0274-h-index) |
 | [0324-wiggle-sort-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Snehilsingh071/dsapraactice/tree/master/0347-top-k-frequent-elements) |
+| [0414-third-maximum-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0414-third-maximum-number) |
 | [0611-valid-triangle-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0611-valid-triangle-number) |
 | [0905-sort-array-by-parity](https://github.com/Snehilsingh071/dsapraactice/tree/master/0905-sort-array-by-parity) |
 | [0910-smallest-range-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0910-smallest-range-ii) |
