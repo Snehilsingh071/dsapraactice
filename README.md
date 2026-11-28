@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Snehilsingh071/dsapraactice/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/Snehilsingh071/dsapraactice/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Snehilsingh071/dsapraactice/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0263-ugly-number) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Snehilsingh071/dsapraactice/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
 | [0152-maximum-product-subarray](https://github.com/Snehilsingh071/dsapraactice/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/Snehilsingh071/dsapraactice/tree/master/0392-is-subsequence) |
 | [1025-divisor-game](https://github.com/Snehilsingh071/dsapraactice/tree/master/1025-divisor-game) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Snehilsingh071/dsapraactice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Snehilsingh071/dsapraactice/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0543-diameter-of-binary-tree) |
@@ -420,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Snehilsingh071/dsapraactice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Snehilsingh071/dsapraactice/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0543-diameter-of-binary-tree) |
@@ -452,4 +456,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0543-diameter-of-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
