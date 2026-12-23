@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Snehilsingh071/dsapraactice/tree/master/0007-reverse-integer) |
 | [0070-climbing-stairs](https://github.com/Snehilsingh071/dsapraactice/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/Snehilsingh071/dsapraactice/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
 | [0202-happy-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Snehilsingh071/dsapraactice/tree/master/0204-count-primes) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/Snehilsingh071/dsapraactice/tree/master/0089-gray-code) |
 | [0260-single-number-iii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0287-find-the-duplicate-number) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Snehilsingh071/dsapraactice/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -485,4 +487,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/Snehilsingh071/dsapraactice/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
