@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/Snehilsingh071/dsapraactice/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Snehilsingh071/dsapraactice/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Snehilsingh071/dsapraactice/tree/master/0836-rectangle-overlap) |
 | [0910-smallest-range-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0910-smallest-range-ii) |
 | [1025-divisor-game](https://github.com/Snehilsingh071/dsapraactice/tree/master/1025-divisor-game) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/Snehilsingh071/dsapraactice/tree/master/0089-gray-code) |
 | [0260-single-number-iii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/Snehilsingh071/dsapraactice/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0672-bulb-switcher-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Snehilsingh071/dsapraactice/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Dynamic Programming
 |  |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Snehilsingh071/dsapraactice/tree/master/0199-binary-tree-right-side-view) |
 | [0404-sum-of-left-leaves](https://github.com/Snehilsingh071/dsapraactice/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0672-bulb-switcher-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
 |  |
@@ -493,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Snehilsingh071/dsapraactice/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Snehilsingh071/dsapraactice/tree/master/0199-binary-tree-right-side-view) |
 | [0404-sum-of-left-leaves](https://github.com/Snehilsingh071/dsapraactice/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0672-bulb-switcher-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## DP on Trees
 |  |
