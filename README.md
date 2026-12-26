@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Snehilsingh071/dsapraactice/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/Snehilsingh071/dsapraactice/tree/master/0027-remove-element) |
 | [0041-first-missing-positive](https://github.com/Snehilsingh071/dsapraactice/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/Snehilsingh071/dsapraactice/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/Snehilsingh071/dsapraactice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Snehilsingh071/dsapraactice/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/Snehilsingh071/dsapraactice/tree/master/0152-maximum-product-subarray) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Snehilsingh071/dsapraactice/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/Snehilsingh071/dsapraactice/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Snehilsingh071/dsapraactice/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/Snehilsingh071/dsapraactice/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/Snehilsingh071/dsapraactice/tree/master/0096-unique-binary-search-trees) |
@@ -514,4 +516,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Snehilsingh071/dsapraactice/tree/master/0089-gray-code) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Snehilsingh071/dsapraactice/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
