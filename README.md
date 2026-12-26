@@ -438,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/Snehilsingh071/dsapraactice/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0993-cousins-in-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0993-cousins-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -451,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0543-diameter-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0672-bulb-switcher-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0993-cousins-in-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0993-cousins-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -466,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/Snehilsingh071/dsapraactice/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0993-cousins-in-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0993-cousins-in-binary-tree) |
 ## String Matching
 |  |
 | ------- |
@@ -498,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/Snehilsingh071/dsapraactice/tree/master/0404-sum-of-left-leaves) |
 | [0672-bulb-switcher-ii](https://github.com/Snehilsingh071/dsapraactice/tree/master/0672-bulb-switcher-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0993-cousins-in-binary-tree](https://github.com/Snehilsingh071/dsapraactice/tree/master/0993-cousins-in-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
